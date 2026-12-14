@@ -17,11 +17,11 @@
 
   <p align="center">
     Kiker-Best-Shop is an intelligent e-commerce assistant that uses AI to understand customer needs and recommend the best products based on semantic search. It combines the power of vector databases with conversational AI to provide accurate answers.    <br />
-    <a href="https://github.com/niicolaas/Kiker-Best-Shop"><strong>Explore the docs »</strong></a>
+     
     <br />
     <br />
-    <a href="https://github.com/niicolaas/Kiker-Best-Shop">View Demo (Not Available now)</a>
-    &middot;
+     
+     
     <a href="https://github.com/niicolaas/Kiker-Best-Shop/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
     &middot;
     <a href="https://github.com/niicolaas/Kiker-Best-Shop/issues/new?labels=enhancement&template=feature-request---.md">Request Feature</a>
